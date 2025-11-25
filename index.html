@@ -3,152 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MyPinBoardOrganizer - Organize suas Ideias</title>
+    <title>MyPinBoardOrganizer - Organizador Pessoal</title>
     <style>
-        :root {
-            --primary-color: #0077b6; /* Azul mais amigável e profissional */
-            --secondary-color: #023e8a;
-            --text-color: #333;
-            --bg-color: #f0f9ff; /* Fundo azul bem clarinho */
-            --white: #ffffff;
-        }
-
+        /* Configuração Básica e Cores */
         body {
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            line-height: 1.7;
+            background-color: #f4f8fb; /* Azulzinho gelo fundo */
+            color: #333;
+            line-height: 1.6;
         }
 
-        /* Navbar Styles */
+        /* Barra de Navegação */
         nav {
-            background-color: var(--white);
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            padding: 1.2rem 5%;
+            background-color: white;
+            padding: 20px 5%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
             display: flex;
             justify-content: space-between;
             align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
         }
 
         .logo {
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: var(--primary-color);
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #0077b6; /* Azul forte */
             text-decoration: none;
-            display: flex;
-            align-items: center;
         }
-        
-        .logo svg { margin-right: 10px; fill: var(--primary-color); }
 
-        .nav-links a {
-            margin-left: 25px;
+        .links a {
             text-decoration: none;
             color: #555;
-            font-weight: 600;
-            transition: color 0.3s;
-            font-size: 0.95rem;
+            margin-left: 20px;
+            font-weight: 500;
         }
 
-        .nav-links a:hover {
-            color: var(--primary-color);
-        }
+        .links a:hover { color: #0077b6; }
 
-        /* Hero Section */
-        header.hero {
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        /* Cabeçalho Principal (Hero) */
+        header {
+            background: linear-gradient(135deg, #0077b6, #00b4d8); /* Degradê Azul */
             color: white;
-            padding: 100px 5%;
+            padding: 80px 20px;
             text-align: center;
-            border-bottom-left-radius: 50px;
-            border-bottom-right-radius: 50px;
         }
 
-        .hero h1 {
-            font-size: 2.8rem;
-            margin-bottom: 20px;
-            font-weight: 800;
-        }
-
-        .hero p {
-            font-size: 1.25rem;
-            max-width: 750px;
-            margin: 0 auto 35px auto;
-            opacity: 0.95;
-        }
-
-        .hero-btn {
-            background-color: var(--white);
-            color: var(--primary-color);
-            padding: 15px 35px;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 30px;
-            display: inline-block;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-
-        .hero-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        }
-
-        /* Content Sections */
-        .section {
-            padding: 80px 5%;
-        }
-
-        .section-title {
-            text-align: center;
-            color: var(--secondary-color);
-            margin-bottom: 60px;
-            font-size: 2rem;
-        }
-
-        .grid-features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 40px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .card {
-            background: var(--white);
-            padding: 40px 30px;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            text-align: center;
-            transition: transform 0.3s;
-        }
+        h1 { margin: 0 0 20px 0; font-size: 2.5rem; }
         
-        .card:hover {
-            transform: translateY(-5px);
-        }
+        p.subtitle { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9; }
 
-        .card h3 {
-            color: var(--primary-color);
-            margin-top: 20px;
-            font-size: 1.3rem;
-        }
-        
-        .card-icon {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-            display: inline-block;
-        }
-
-        /* Trust Section */
-        .trust-section {
-            background-color: var(--white);
-            border-radius: 25px;
-            padding: 60px;
-            max-width: 900px;
-            margin: 0 auto;
-            text-align:
+        .btn {
+            background-color: white;
+            color: #0077b6;
+            padding: 12px 30px;
+            border-radius:
